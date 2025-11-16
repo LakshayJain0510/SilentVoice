@@ -1,0 +1,25 @@
+{% extends 'layout.html' %}
+{% block body_class %}overflow-hidden-body{% endblock %}
+{% block other_css %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='translate_page_style.css')}}">
+{% endblock %}
+
+{% block content %}
+    <div class="camera_image">
+        <div class="text_messages">Text After translation</div>
+    </div>
+    <div class="control_panel">
+        <div class="camera control">
+            <img src="{{url_for('static',filename='images/camera.png')}}" class="cam image">
+        </div>
+        <div class="microphone control">
+            <img src="{{url_for('static',filename='images/microphone.png')}}" class="mic image">
+        </div>
+        <div class="text control">
+            <img src="{{url_for('static',filename='images/message.png')}}" class="txt image">
+        </div>
+        <div class="close control">
+            <img src="{{url_for('static',filename='images/close.png')}}" class="cross image">
+        </div>
+    </div>
+{% endblock %}
